@@ -1,4 +1,4 @@
-FROM php:8.3.31-apache
+FROM php:8.3.38-apache
 
 USER root 
 
